@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: ReplicaSet
+metadata:
+  name: myreplicaset
+  labels:
+    app: myapp-first-rs
+    explore: first-rs
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: first-rs
+  template:
+    metadata:
+      labels:
+        app: first-rs
+    spec:
+      containers:
+        - name: myapp-nginx
+          image: nginx:latest

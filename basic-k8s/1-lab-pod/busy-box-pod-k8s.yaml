@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: busy-box-pod
+  labels:
+    check: network-connectivity
+spec:
+  containers:
+    - name: busy-box-cont
+      image: busybox:latest
+      command: ["sleep", "3600"]

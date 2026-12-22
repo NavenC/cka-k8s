@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: first-pod
+  labels:
+    type: explore
+    learn: k8s
+spec:
+  containers:
+    - name: nginx
+      image: nginx

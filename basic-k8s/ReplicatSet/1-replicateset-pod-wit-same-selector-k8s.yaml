@@ -1,0 +1,10 @@
+#this pod should not run it should terminate, coz i am using same labels selector of basic-k8s\ReplicatSet\1-replicateset-k8s.yaml in this pod, so this should not run
+apiVersion: v1 
+kind: Pod
+metadata:
+  name: pod-sure-to-terminate
+  labels:
+    app: first-rs
+spec:
+  - name: nginx 
+    image: nginx:latest
