@@ -12,6 +12,7 @@ spec:
       app: first-rs
   template:
     metadata:
+      name: myapp-nginx-cont
       labels:
         app: first-rs
     spec:

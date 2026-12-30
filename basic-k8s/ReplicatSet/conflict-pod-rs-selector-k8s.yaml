@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: conflict-pod-rs
+  labels:
+    app: first-rs
+spec:
+  containers:
+    - name: conflict-pod-rs
+      image: nginx 
+
